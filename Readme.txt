@@ -21,3 +21,28 @@ git branch Maraon_B3
 git branch Maraon_B4
 git branch
 git checkout Maraon_B1
+(Branch 1)
+git status
+git add --all
+git status
+git commit -m "Add ammends in Profile.txt and update Readme.txt"
+git status
+git checkout Maraon_B2
+(Branch 2)
+git checkout Maraon_B1 -- Readme.txt
+git status
+git add --all
+git status
+git commit -m "Add ammends in Education.txt and update Readme.txt"
+git status
+git checkout Maraon_B3
+(Branch 3)
+git checkout Maraon_B2 -- Readme.txt
+git status
+git rm Test.py
+git status
+git add --all
+git status
+git commit -m "Add ammends in Background.txt, update Readme.txt, remove Test.py"
+git status
+git checkout Maraon_B4
