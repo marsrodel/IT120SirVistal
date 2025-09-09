@@ -1,0 +1,23 @@
+(Main)
+mkdir Maraon_IT120_Act1
+cd Maraon_IT120_Act1
+git init
+touch Profie.txt
+touch Education.txt
+touch Background.txt
+touch Readme.txt
+touch Test.py
+git add .
+git status
+git commit -m "Add required files"
+git status
+git add .
+git status
+git commit -m "Update all the file with required ammends."
+git status
+git branch Maraon_B1
+git branch Maraon_B2
+git branch Maraon_B3
+git branch Maraon_B4
+git branch
+git checkout Maraon_B1
