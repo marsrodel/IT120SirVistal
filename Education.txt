@@ -2,3 +2,6 @@ Elementary School : North Cabadbaran Central Elementary School
 Year Graduated : 2017
 High School : Northern Mindanao Colleges, Inc.
 Year Graduated : 2023
+College : Caraga State University Cabadbaran Campus
+Program : Bachelor of Science in Information Technology
+Year Level : 3

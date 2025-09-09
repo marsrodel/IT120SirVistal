@@ -28,3 +28,11 @@ git status
 git commit -m "Add ammends in Profile.txt and update Readme.txt"
 git status
 git checkout Maraon_B2
+(Branch 2)
+git checkout Maraon_B1 -- Readme.txt
+git status
+git add --all
+git status
+git commit -m "Add ammends in Education.txt and update Readme.txt"
+git status
+git checkout Maraon_B3
