@@ -5,3 +5,9 @@ Gender : Male
 Age : 20
 Birthday : June 6, 2005
 Contacts : 09811537756
+Birth of Place : Cabadbaran City
+Religion : Catholic
+Father's Name : Roy G. Maraon
+Occupation : Painter
+Mother's Name : Glenda G. Maraon
+Occupation : House Wife

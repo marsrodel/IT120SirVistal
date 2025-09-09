@@ -21,3 +21,10 @@ git branch Maraon_B3
 git branch Maraon_B4
 git branch
 git checkout Maraon_B1
+(Branch 1)
+git status
+git add --all
+git status
+git commit -m "Add ammends in Profile.txt and update Readme.txt"
+git status
+git checkout Maraon_B2
